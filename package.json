@@ -2,17 +2,24 @@
   "name": "node-express-simple-boilerplate",
   "version": "1.0.0",
   "description": "Simple Node.js + Express boilerplate project.",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {
-    "start": "nodemon index.js"
+    "dev": "TZ=UTC nodemon --watch src --ext ts --exec tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.17.1"
+    "date-fns": "^4.3.0",
+    "decimal.js": "^10.6.0",
+    "express": "^4.17.1",
+    "fast-xml-parser": "^5.8.0",
+    "zod": "^4.4.3"
   },
-  "author": "Omar Muscatello",
-  "license": "ISC",
   "devDependencies": {
-    "nodemon": "^2.0.4"
+    "@types/express": "^5.0.6",
+    "nodemon": "^2.0.22",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
   }
 }
